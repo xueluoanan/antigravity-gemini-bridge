@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "antigravity-gemini-bridge": {
+      "command": "python3",
+      "args": [
+        "/ABSOLUTE/PATH/TO/antigravity-gemini-bridge/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "BRIDGE_SESSIONS_DIR": "/ABSOLUTE/PATH/TO/antigravity-gemini-bridge/sessions",
+        "BRIDGE_CREDENTIALS_PATH": "/ABSOLUTE/PATH/TO/antigravity-gemini-bridge/credentials.json",
+        "BRIDGE_TOKEN_PATH": "/ABSOLUTE/PATH/TO/antigravity-gemini-bridge/token.json",
+        "BRIDGE_TARGET_EMAIL": "your-email@gmail.com"
+      }
+    }
+  }
+}
